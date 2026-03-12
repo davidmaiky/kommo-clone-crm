@@ -1,0 +1,5 @@
+{
+  "name": "Kommo Clone CRM",
+  "description": "A CRM system with sales pipeline management and integrated WhatsApp messaging using Baileys.",
+  "requestFramePermissions": []
+}
